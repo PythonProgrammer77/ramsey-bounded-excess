@@ -171,4 +171,5 @@ int main(){
   cerr<<m<<' '<<stats[m][0]<<' '<<stats[m][1]<<' '<<stats[m][2]<<' '<<(unsigned long long)row<<'\n';
  }
  cerr<<"verified "<<codes.size()<<" cases\n";
+ return 0;
 }
