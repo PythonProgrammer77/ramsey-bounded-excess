@@ -4,7 +4,7 @@ Proposed proofs by PythonProgrammer77 with Codex for the first two cases beyond 
 
 **General exponent.** For a connected graph of positive excess $b=e(H)-v(H)$ we obtain exponent $\sqrt{8b/3}+O(b^{1/3})$. For any graph of $m\ge1$ edges we obtain $\lceil\sqrt{8m/3}\rceil$. The [general bound](https://github.com/PythonProgrammer77/ramsey-bounded-excess/blob/main/asymptotic.pdf) gives explicit integer inequalities and uses no computation.
 
-[Further embedding criteria](https://github.com/PythonProgrammer77/ramsey-bounded-excess/blob/main/extensions.pdf) cover a forest layer and the complement of the incidence graph of the projective plane of order seven at exponent 108. Run **python3 sched.py** to check the five placements against **schedule.txt**.
+[Further embedding criteria](https://github.com/PythonProgrammer77/ramsey-bounded-excess/blob/main/extensions.pdf) cover a forest layer with a low-degree remainder and the complement of the incidence graph of the projective plane of order seven at exponent 108. The last section proves a barrier at factor 19/18 for the anchor counting test. Run **python3 sched.py** to check the five placements against **schedule.txt**.
 
 **Fifth-power theorem.** Every fixed connected graph $H$ with $e(H)-v(H)\le 13$ satisfies $R(H,K_n)=O_H(n^5)$.
 
