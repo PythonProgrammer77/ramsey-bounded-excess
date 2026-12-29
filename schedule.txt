@@ -1,0 +1,6 @@
+114 5871 5884
+(0, (1, 0, 0)) misses [(1, (0, 1, 1))] earlier 0 gap 1 missing 0 budget 0
+(1, (0, 1, 0)) misses [(0, (0, 0, 1))] earlier 0 gap 1 missing 0 budget 0
+(1, (1, 0, 0)) misses [(0, (0, 1, 1)), (0, (0, 1, 2)), (0, (0, 1, 3)), (0, (0, 1, 4)), (0, (0, 1, 5))] earlier 2 gap 3 missing 3 budget 3
+(1, (0, 0, 1)) misses [(0, (1, 1, 0)), (0, (1, 2, 0)), (0, (1, 3, 0)), (0, (1, 4, 0)), (0, (1, 5, 0)), (0, (1, 6, 0))] earlier 2 gap 4 missing 6 budget 6
+(0, (0, 1, 0)) misses [(1, (1, 0, 1)), (1, (1, 0, 2)), (1, (1, 0, 3)), (1, (1, 0, 4)), (1, (1, 0, 5))] earlier 2 gap 3 missing 3 budget 3
